@@ -1,4 +1,5 @@
-<meta name="google-site-verification" content="niPsLJLc5tM9_z0VGKfOOD4ltN73uHyGJMH-szE-JTE" />
+<meta name="google-site-verification" content="NQwOpQArlWafUPMTR1j5d9exbSu-xvppmUukLFZEFg8" />
+
 # Términos y Condiciones de Uso de Ole Mis Bolos
 
 Última actualización: 6 de diciembre de 2026
