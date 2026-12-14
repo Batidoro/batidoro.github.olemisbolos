@@ -4,7 +4,7 @@
 
 Última actualización: 12 de diciembre de 2026
 
-Bienvenido a Ole Mis Bolos. Estos Términos y Condiciones de Uso (en adelante, «los Términos») regulan el acceso y uso de la aplicación móvil Ole Mis Bolos (en adelante, «la Aplicación»), desarrollada y gestionada por Batidoro Apps, con domicilio en Avda. Comuneros 21, Salamanca, España, y correo electrónico de contacto batidoro@gmail.com. Al descargar, instalar o utilizar la Aplicación, aceptas quedar vinculado por estos Términos. Si no estás de acuerdo con alguna de sus condiciones, debes abstenerte de utilizar la Aplicación.
+Bienvenido a Ole Mis Bolos. Estos Términos y Condiciones de Uso (en adelante, «los Términos») regulan el acceso y uso de la aplicación móvil Ole Mis Bolos (en adelante, «la Aplicación»), desarrollada y gestionada por Batidoro Apps, con domicilio en Avda. Comuneros 21, Salamanca, España, y correo electrónico de contacto olemisbolos@gmail.com. Al descargar, instalar o utilizar la Aplicación, aceptas quedar vinculado por estos Términos. Si no estás de acuerdo con alguna de sus condiciones, debes abstenerte de utilizar la Aplicación.
 
 ## 1. Objeto de la Aplicación
 
