@@ -2,7 +2,7 @@
 
 Última actualización: 12 de diciembre de 2026
 
-Batidoro Apps (en adelante, «el Responsable»), con domicilio en Avda. Comuneros 21, Salamanca, España, y correo electrónico de contacto batidoro@gmail.com, es responsable del tratamiento de los datos personales recogidos a través de la aplicación móvil Ole Mis Bolos (en adelante, «la Aplicación»), disponible de forma gratuita en Google Play (con suscripción anual opcional dentro de la app).
+Batidoro Apps (en adelante, «el Responsable»), con domicilio en Avda. Comuneros 21, Salamanca, España, y correo electrónico de contacto olemisbolos@gmail.com, es responsable del tratamiento de los datos personales recogidos a través de la aplicación móvil Ole Mis Bolos (en adelante, «la Aplicación»), disponible de forma gratuita en Google Play (con suscripción anual opcional dentro de la app).
 
 ## 1. Datos que recopilamos y permisos
 
@@ -40,11 +40,11 @@ Los datos de tu calendario, fichas de actuaciones e historial permanecen almacen
 
 • Control directo desde la app: puedes eliminar fichas de actuación, registros de plantilla o caché, borrar el historial de cambios, retirar el acceso a colaboradores, desvincular Google Calendar o cerrar sesión en cualquier momento desde la propia Aplicación.
 • Revocación de permisos y borrado en Google: puedes revocar en cualquier momento el acceso de la Aplicación a tu cuenta de Google, Google Calendar, Google Sheets y metadatos de Google Drive desde los ajustes de seguridad de tu cuenta de Google, eliminar directamente la hoja de cálculo desde Google Drive / Google Sheets, y revocar el permiso de Contactos en los ajustes de Android.
-• Solicitud de eliminación completa: si deseas solicitar la supresión definitiva de tu cuenta y de todos los datos asociados en Firebase Authentication y Cloud Firestore, escribe a batidoro@gmail.com indicando el correo de tu cuenta de Google y el UID mostrado en la app.
+• Solicitud de eliminación completa: si deseas solicitar la supresión definitiva de tu cuenta y de todos los datos asociados en Firebase Authentication y Cloud Firestore, escribe a olemisbolos@gmail.com indicando el correo de tu cuenta de Google y el UID mostrado en la app.
 
 ## 5. Tus derechos (RGPD)
 
-Como usuario, puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad enviando un correo electrónico a batidoro@gmail.com. También tienes derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD) si consideras que el tratamiento de tus datos no se ajusta a la normativa vigente.
+Como usuario, puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad enviando un correo electrónico a olemisbolos@gmail.com. También tienes derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD) si consideras que el tratamiento de tus datos no se ajusta a la normativa vigente.
 
 ## 6. Cambios en esta política
 
