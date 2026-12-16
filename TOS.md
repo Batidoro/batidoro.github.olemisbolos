@@ -8,7 +8,7 @@ Bienvenido a Ole Mis Bolos. Estos Términos y Condiciones de Uso (en adelante, �
 
 ## 1. Objeto de la Aplicación
 
-Ole Mis Bolos es una herramienta móvil diseñada para gestionar y coordinar calendarios de actuaciones musicales, reservas de contratación, plantillas de formación musical, asignación de cachés por bolo, contactos de contratación e historial de cambios, con sincronización opcional en Google Calendar y Google Sheets, además de accesos rápidos a mapas, teléfono y mensajería.
+Ole Mis Bolos es una herramienta móvil diseñada para gestionar y coordinar calendarios de actuaciones musicales, reservas de contratación, plantillas de formación musical, asignación de cachés por bolo, contactos de contratación e historial de cambios, con sincronización opcional en Google Calendar, además de accesos rápidos a mapas, teléfono y mensajería.
 
 ## 2. Licencia de uso y propiedad intelectual
 
